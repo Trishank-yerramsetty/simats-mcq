@@ -1,0 +1,24 @@
+#screen2{background:linear-gradient(160deg,#eef1f6 0%,#fbfcfe 55%,#f2f4f8 100%)}
+.p-header{height:62px;flex:none;background:linear-gradient(180deg,#14468f,#0f3a7a);border-bottom:2px solid #d9822b;display:flex;align-items:center;position:relative;padding:0 18px}
+.p-left{display:flex;align-items:center;gap:22px;position:absolute;left:18px}
+.p-logo{height:38px}
+.secure-exit.s2{background:rgba(214,60,80,.42);border:1px solid rgba(255,120,130,.25);color:#ffd9de;font-size:10.5px;font-weight:600;padding:4px 14px}
+.p-title{margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center}
+.p-title h2{color:#fff;font-size:19px;font-weight:700;letter-spacing:.1px;line-height:1.15}
+.p-title span{margin-top:4px;background:rgba(8,28,70,.6);color:#f39a2c;font-size:9px;font-weight:700;letter-spacing:.6px;padding:1.5px 12px;border-radius:5px}
+.p-main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:30px}
+.p-main h3{font-size:19px;font-weight:700;color:#1b2340}
+.p-main p{font-size:11.5px;color:#7a8296;margin:6px 0 34px}
+.cards{display:flex;gap:14px;align-items:flex-start}
+.card{width:152px;height:128px;background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(30,45,90,.10);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:transform .28s ease,box-shadow .28s ease;border:1px solid #eef0f5}
+.card .ic{width:44px;height:44px;border-radius:10px;background:#dde6f8;display:flex;align-items:center;justify-content:center;margin-bottom:12px;transition:background .28s ease,transform .28s ease,box-shadow .28s ease}
+.card .ic svg{width:28px;height:28px;transition:transform .28s ease}
+.card .nm{font-size:12.5px;font-weight:600;color:#3d4659}
+.card .st{margin-top:8px;font-size:7px;font-weight:700;letter-spacing:.3px;color:#2b3345;display:flex;align-items:center}
+.card .st b{width:4px;height:4px;border-radius:50%;background:#27ae60;margin-right:4px}
+.card .st.off b{background:#9aa3b5}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(30,45,90,.20)}
+.card:hover .ic{background:#2f6be0;transform:scale(1.12);box-shadow:0 5px 12px rgba(47,107,224,.35)}
+.card:hover .nm{color:#1b2340}
+.p-footer{height:44px;flex:none;background:linear-gradient(180deg,#14468f,#0f3a7a);border-top:2px solid #d9822b;color:#fff;font-size:10px;font-weight:500;display:flex;align-items:center;justify-content:center}
+.p-footer em{font-style:normal;color:#f39a2c;font-weight:700}

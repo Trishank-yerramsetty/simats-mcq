@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIMATS Secure Browser</title>
+<link rel="icon" href="assets/simats-seal.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/screen1-loading.css">
+<link rel="stylesheet" href="css/screen2-portal.css">
+<link rel="stylesheet" href="css/screen3-exam.css">
+</head>
+<body>
+
+<!-- ============ SCREEN 1 : LOADING ============ -->
+<section id="screen1" class="screen active">
+  <div class="load-card">
+    <div class="load-icon">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>
+    </div>
+    <h1>SIMATS Secure Browser</h1>
+    <div class="load-sub">EXAMINATION PORTAL</div>
+    <ul class="load-steps">
+      <li id="ls1"><i></i>Connecting to server</li>
+      <li id="ls2"><i></i>Verifying session</li>
+      <li id="ls3"><i></i>Loading exam</li>
+    </ul>
+    <div class="load-bar"><div id="loadFill"></div></div>
+    <div class="load-ready" id="loadReady">&nbsp;</div>
+  </div>
+</section>
+
+<!-- ============ SCREEN 2 : STUDENT PORTAL ============ -->
+<section id="screen2" class="screen">
+  <header class="p-header">
+    <div class="p-left">
+      <img src="assets/simats-engineering-header.png" alt="SIMATS Engineering" class="p-logo">
+      <button class="secure-exit s2" data-exit>Secure Exit</button>
+    </div>
+    <div class="p-title"><h2>SIMATS Online Programming Lab</h2><span>APPLICATIONS DASHBOARD</span></div>
+  </header>
+  <main class="p-main">
+    <h3>Welcome Back</h3>
+    <p>Select your learning path below to continue your coding journey.</p>
+    <div class="cards">
+      <div class="card" data-card="practice">
+        <div class="ic"><svg viewBox="0 0 40 40"><rect x="5" y="8" width="30" height="20" rx="2.5" fill="#cfe1f5" stroke="#5f93c8" stroke-width="2"/><rect x="8" y="11" width="24" height="14" rx="1" fill="#4aa3e8"/><rect x="14" y="31" width="12" height="3" rx="1" fill="#7c8da1"/></svg></div>
+        <div class="nm">Practice</div><div class="st off"><b></b>OFFLINE</div>
+      </div>
+      <div class="card" data-card="examination">
+        <div class="ic"><svg viewBox="0 0 40 40"><rect x="9" y="6" width="20" height="27" rx="2.5" fill="#fff" stroke="#b9c3d6" stroke-width="1.5"/><path d="M13 13h12M13 18h12M13 23h8" stroke="#c4cbd9" stroke-width="2" stroke-linecap="round"/><path d="M33 13l3 3-12 14-5 2 1.5-5z" fill="#f08a24"/><path d="M33 13l3 3-2 2-3-3z" fill="#d9534f"/></svg></div>
+        <div class="nm">Examination</div><div class="st"><b></b>SYSTEM ONLINE</div>
+      </div>
+      <div class="card" data-card="mcq">
+        <div class="ic"><svg viewBox="0 0 40 40"><rect x="8" y="7" width="10" height="26" rx="1.5" fill="#2e9e5b"/><rect x="14" y="9" width="10" height="26" rx="1.5" fill="#3fb06b" stroke="#fff" stroke-width="1"/><rect x="21" y="8" width="11" height="26" rx="1.5" fill="#3b6fc9" transform="rotate(8 26 21)"/><rect x="26" y="10" width="6" height="22" rx="1" fill="#d9534f" transform="rotate(8 29 21)"/></svg></div>
+        <div class="nm">MCQ</div><div class="st"><b></b>SYSTEM ONLINE</div>
+      </div>
+      <div class="card" data-card="simats-mcq" id="cardMcq">
+        <div class="ic"><svg viewBox="0 0 40 40"><rect x="9" y="6" width="20" height="27" rx="2.5" fill="#fff" stroke="#b9c3d6" stroke-width="1.5"/><path d="M13 13h12M13 18h12M13 23h8" stroke="#c4cbd9" stroke-width="2" stroke-linecap="round"/><path d="M33 13l3 3-12 14-5 2 1.5-5z" fill="#f08a24"/><path d="M33 13l3 3-2 2-3-3z" fill="#d9534f"/></svg></div>
+        <div class="nm">SIMATS MCQ Exam</div><div class="st"><b></b>SYSTEM ONLINE</div>
+      </div>
+    </div>
+  </main>
+  <footer class="p-footer">© 2026 <em>SIMATS Online Lab</em>. All rights reserved.</footer>
+</section>
+
+<!-- ============ SCREEN 3 : MCQ EXAMINATION ============ -->
+<section id="screen3" class="screen">
+  <div class="exam" id="exam">
+    <div class="topctl" id="topctl">
+      <button class="secure-exit s3" data-exit>Secure Exit</button>
+      <button class="toggle" id="toggle" aria-label="Toggle question panel"><span></span><span></span><span></span></button>
+    </div>
+
+    <aside class="side" id="side">
+      <div class="side-in">
+        <div class="side-head"><img src="assets/simats-seal.png" alt="SIMATS"><div>SIMATS EXAM PORTAL</div></div>
+        <div class="prog"><div class="prog-bar"><div id="progFill"></div></div>
+          <div class="prog-txt"><span id="progTxt">You have completed 0 out of 180 questions.</span><span id="progPct">0%</span></div></div>
+        <div class="sel-head"><svg width="13" height="13" viewBox="0 0 14 14"><rect x="1" y="1" width="12" height="12" rx="2" fill="none" stroke="#1f5fd0" stroke-width="1.6"/><path d="M1 7h12M7 1v12" stroke="#1f5fd0" stroke-width="1.6"/></svg>Select Question</div>
+        <div class="grid-wrap"><div class="grid" id="grid"></div></div>
+        <ul class="legend">
+          <li><i class="d g"></i>Answered</li>
+          <li><i class="d o"></i>Marked for Review</li>
+          <li><i class="d b"></i>Current Question</li>
+          <li><i class="d n"></i>Not Answered</li>
+          <li><i class="d y"></i>Violation Count: <span class="vio" id="vio">0</span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="main">
+      <div class="m-head">
+        <div class="ident"><span class="pick" id="regTxt">192525306</span> – <span class="pick" id="courseTxt">CSA17</span>
+          <ul class="dd" id="regDD"></ul><ul class="dd" id="courseDD"></ul></div>
+        <div class="timer" id="timer">03:00:00</div>
+      </div>
+      <div class="m-body">
+        <div class="qno" id="qno">Question 1 of 180</div>
+        <div class="qtext" id="qtext"></div>
+        <div class="opts" id="opts"></div>
+        <div class="btns"><button class="b-save" id="btnSave">Save for Review</button><button class="b-next" id="btnNext">Next</button></div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- Secure Exit password dialog (styled to match the supplied reference image) -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="exitTitle">
+  <div class="box exit-box">
+    <h4 id="exitTitle">Secure Exit</h4>
+    <p>Enter the invigilator password to close the browser.</p>
+    <div class="exit-version">SIMATS Browser version 0.7.1</div>
+    <input id="exitPassword" class="exit-password" type="password" placeholder="Password" autocomplete="off" aria-label="Invigilator password">
+    <div class="exit-error" id="exitError" role="alert"></div>
+    <div class="mb exit-actions">
+      <button type="button" class="reset-position" id="resetExitPosition">Reset button position</button>
+      <button type="button" class="cancel" id="exitCancel">Cancel</button>
+      <button type="button" class="danger" id="exitConfirm">Exit</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="data/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

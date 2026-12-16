@@ -1,0 +1,12 @@
+#screen1{background:radial-gradient(ellipse at 50% 40%,#2459d1 0%,#1b4cbf 55%,#173fa6 100%);align-items:center;justify-content:center}
+.load-card{width:min(360px,88vw);padding:34px 30px 26px;border-radius:22px;background:rgba(255,255,255,.13);box-shadow:0 10px 50px rgba(8,25,90,.35);backdrop-filter:blur(6px);text-align:center;color:#fff;font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif}
+.load-icon{width:44px;height:44px;border-radius:10px;background:rgba(70,130,255,.65);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.load-card h1{font-size:21px;font-weight:700;letter-spacing:-.3px}
+.load-sub{font-size:11.5px;letter-spacing:1.4px;color:#c5d6ff;margin:6px 0 30px;font-weight:500}
+.load-steps{list-style:none;text-align:left;margin:0 0 20px 8px}
+.load-steps li{display:flex;align-items:center;font-size:12.5px;font-weight:500;color:#eaf1ff;margin-bottom:11px;opacity:.55;transition:.4s}
+.load-steps li i{width:8px;height:8px;border-radius:50%;background:#7fa6f0;margin-right:10px}
+.load-steps li.on{opacity:1}.load-steps li.on i{background:#7be0c3;box-shadow:0 0 6px #7be0c3aa}
+.load-bar{height:3px;border-radius:3px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0 12px}
+#loadFill{height:100%;width:0;background:linear-gradient(90deg,#4b8cff,#bcd5ff);border-radius:3px}
+.load-ready{font-size:11px;color:#b9cdf6;font-weight:500}
